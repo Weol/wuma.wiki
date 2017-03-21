@@ -1,6 +1,6 @@
 This wiki contains all necesarry information for installing and using WUMA.
 
-## About
+# About
 WUMA is an addon that provides server administrators with control over what their users can spawn. It enables them to restrict what a usergroup or individual player can spawn, or how many they can spawn. It also provides loadouts for a usergroup or individual player.
 
 ### Restrictions
