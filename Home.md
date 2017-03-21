@@ -1,4 +1,3 @@
-# Welcome to the WUMA wiki!
 This wiki contains all necesarry information for installing and using WUMA.
 
 ## About
