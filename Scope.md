@@ -1,4 +1,3 @@
-### Scope
 A scope is a modifier on a restriction, limit, or a loadout weapon. It gives server administrators the opportunity to specify how long they want a item to exist, or when they want it to be enabled. Items with scopes will automatically delete themselves or disable themselves when the scopes detect that they should.
 
 There are four types of scopes:
