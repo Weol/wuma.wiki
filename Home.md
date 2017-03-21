@@ -11,3 +11,10 @@ Administrators may limit any entity, weapon, vehicle, npc, effect, ragdoll, or p
 
 ### Loadouts
 Administrators may edit any usergroup's or player's loadout. They can add and remove weapons, and set the weapons primary and secondary ammo. They can also assign a weapons as a primary weapon, meaning the players will spawn holding that weapon. Weapons in the loadout can also be added with a [scope](https://github.com/Weol/WUMA/wiki/scope) to add weapons to loadouts for a specific period of time or on a specific map.
+
+# Installation
+Simply clone or download the repository into you addons folder. To delete simply delete the WUMA folder from your addons folder.
+
+# Compatibility
+WUMA implements CAMI which means it is compatible with any admin mod that also implements it. WUMA may conflict with any addons that change any of Garry's Mod standard libraries or certain sandbox functions.
+
