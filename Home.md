@@ -29,20 +29,20 @@ These settings apply only the player using the interface.
 
 **Auto-unsubscribe to user data** choose how long, or if ever, after not using the interface before you stop receiving user data updates from the server.
 
-**Fetch data** Flushes and re-requests all data
-**Flush data** Flushes all data
-**Flush user data** Flushes all user data
+**Fetch data** Flushes and re-requests all data.
+**Flush data** Flushes all data.
+**Flush user data** Flushes all user data.
 
 ### Inheritance settings
 You can set up inheritance here. If a usergroups inherits another limits or restrictions everything that applies to that usergroup will apply to the inheriting usergroup. If the inheriting usergroup also restricts or limits the same item, then that restriction or limit will apply instead. This also means that any usergroups that inherits from the inheriting usergroup will also inherit the first usergroups restrictions and limits, if however the second usergroup has a restricts or limits something that the first usergroup restricts or limits then the third usergroup will inherit the second usergroups instance of the restriction or limit.
 
-**Select inheritance for** the usergroup that you want to edit inheritance for
-**Inherit limits from** the usergroup you want the selected usergroup to inherit limits from
-**Inherit restrictions from** the usergroup you want the selected usergroup to inherit restrictions from
+**Select inheritance for** the usergroup that you want to edit inheritance for.
+**Inherit limits from** the usergroup you want the selected usergroup to inherit limits from.
+**Inherit restrictions from** the usergroup you want the selected usergroup to inherit restrictions from.
 
 ### Adv. Server settings
 These settings should be kept as is unless you have a specific reason to change them, they determine how fast and in how big chunks data should be sent to clients.
 
-**Net send interval** the time in seconds between every time a chunk of data is sent
+**Net send interval** the time in seconds between every time a chunk of data is sent.
 **Net send size** size of data chunks in bytes (ish)
 **Data save delay** how long data is cached before it is written to file
