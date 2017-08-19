@@ -1,20 +1,48 @@
-This wiki contains all necesarry information for installing and using WUMA.
+# How to use
 
-# About
-WUMA is an addon that provides server administrators with control over what their users can spawn. It enables them to restrict what a usergroup or individual player can spawn, or how many they can spawn. It also provides loadouts for a usergroup or individual player.
+There are six different interfaces in WUMA.
 
-### Restrictions
-Administrators may restrict any entity, weapon, vehicle, npc, tool, effect, ragdoll, prop model, or entity usage for a usergroup or an individual player. They can also add an [anti-restriction](https://github.com/Weol/WUMA/wiki/anti-restriction) which overrides any normal restriction in place, this function is meant to add exceptions for players in a usergroup so that they can spawn items that are banned for their usergroup. Restrictions can also be added with a [scope](https://github.com/Weol/WUMA/wiki/scope) to restrict items for a certain period of time or on a specific map.
+## Settings
+The settings tab shows all the options that are available to configure WUMA. Here you can configure client and server settings, and set up inheritance.
+![Settings](http://i.imgur.com/LspZbo2.png)
+### Server settings
+**Log level** determines how much WUMA activity is logged. There are three options:
+* None - Nothing is logged
+* Normal - Changes are logged
+* Debug - Changes and debug messages are logged
 
-### Limits
-Administrators may limit any entity, weapon, vehicle, npc, effect, ragdoll, or prop model for a usergroup or an individual player. Items may be limited to any value, even infinity, which means it won't have any limit at all. Limits can also be grouped into [advanded limits](https://github.com/Weol/WUMA/wiki/advanced-limit), which allows administrators to set a group of items to the same limit. This limit can be inclusive or exclusive, meaning that all the items can have the same static limit, or all the items may count towards the same limit. Advanced limits can have their limit set to another advanced limit. Limits can also be added with a [scope](https://github.com/Weol/WUMA/wiki/scope) to restrict items for a certain period of time or on a specific map.
+**Echo changes to** who should get notified about changes
+* Nobody - Nobody gets notified
+* Everybody - Everybody gets notified
+* Access - Everyone who has access to the interface gets notified
+* Relevant - Everyone who are affected by the change gets notified (more or less)
 
-### Loadouts
-Administrators may edit any usergroup's or player's loadout. They can add and remove weapons, and set the weapons primary and secondary ammo. They can also assign a weapons as a primary weapon, meaning the players will spawn holding that weapon. Weapons in the loadout can also be added with a [scope](https://github.com/Weol/WUMA/wiki/scope) to add weapons to loadouts for a specific period of time or on a specific map.
+**Echo changes to chat** if this is checked the users specified above will get a notification in chat, if not they will get a notification in console.
 
-# Installation
-Simply clone or download the repository into you addons folder. To delete simply delete the WUMA folder from your addons folder.
+**Loadout chat command** this textfield sets the chat command that shows the personal loadout selector, this cannot be empty, otherwise it can be anything at all.
 
-# Compatibility
-WUMA implements CAMI which means it is compatible with any admin mod that also implements it. WUMA may conflict with any addons that change any of Garry's Mod standard libraries or certain sandbox functions.
+### Client settings
+These settings apply only the player using the interface.
+**Request data on join** if this is checked you request all data on join, otherwise data will be requested as it is needed.
 
+**Auto-unsubscribe to data** choose how long, or if ever, after not using the interface before you stop receiving data updates from the server.
+
+**Auto-unsubscribe to user data** choose how long, or if ever, after not using the interface before you stop receiving user data updates from the server.
+
+**Fetch data** Flushes and re-requests all data
+**Flush data** Flushes all data
+**Flush user data** Flushes all user data
+
+### Inheritance settings
+You can set up inheritance here. If a usergroups inherits another limits or restrictions everything that applies to that usergroup will apply to the inheriting usergroup. If the inheriting usergroup also restricts or limits the same item, then that restriction or limit will apply instead. This also means that any usergroups that inherits from the inheriting usergroup will also inherit the first usergroups restrictions and limits, if however the second usergroup has a restricts or limits something that the first usergroup restricts or limits then the third usergroup will inherit the second usergroups instance of the restriction or limit.
+
+**Select inheritance for** the usergroup that you want to edit inheritance for
+**Inherit limits from** the usergroup you want the selected usergroup to inherit limits from
+**Inherit restrictions from** the usergroup you want the selected usergroup to inherit restrictions from
+
+### Adv. Server settings
+These settings should be kept as is unless you have a specific reason to change them, they determine how fast and in how big chunks data should be sent to clients.
+
+**Net send interval** the time in seconds between every time a chunk of data is sent
+**Net send size** size of data chunks in bytes (ish)
+**Data save delay** how long data is cached before it is written to file
