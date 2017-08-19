@@ -11,6 +11,8 @@ Here you can manage restrictions for usergroups. There are several types of rest
 * Effect - Restrict effect models
 * NPC - Restrict NPCs
 
+![restrictions](http://i.imgur.com/m6iCevA.png)
+
 Depending on which type is chosen, the **Items** list on the right will display everything of that type that you can restrict. The textbox above it will search through the list, making it easier to find what you are looking for, this search accepts patterns. In the cases of prop, ragdoll, and effect types this list will be disabled, instead models that you want to restrict have to be typed into the search box. The entire model path is required.
 You can select multiple items from the suggestion list, restricting all of them together.
 
