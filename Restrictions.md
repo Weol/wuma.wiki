@@ -13,7 +13,7 @@ Here you can manage restrictions for usergroups. There are several types of rest
 
 ![restrictions](http://i.imgur.com/m6iCevA.png)
 
-Depending on which type is chosen, the **items** list on the right will display everything of that type that you can restrict. The textbox above it will search through the list, making it easier to find what you are looking for, this search accepts patterns. In the cases of the prop, ragdoll, and effect types this list will be disabled, instead models that you want to restrict have to be typed into the search box. The entire model path is required.
+The **items** list on the right will display everything of that type that you can restrict, the items vary from type to type. The textbox above it will search through the list, making it easier to find what you are looking for, this search accepts patterns. In the cases of the prop, ragdoll, and effect types this list will be disabled, instead models that you want to restrict have to be typed into the search box. The entire model path is required.
 You can select multiple items from the suggestion list, restricting all of them together.
 
 The **usergroups** list shows all the usergroups on the server, this is where you select which usergroup(s) you want to restrict items from. If several usergroups are selected then all selected items are restricted from all the selected usergroups.
