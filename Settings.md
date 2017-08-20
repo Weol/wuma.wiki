@@ -27,19 +27,25 @@ These settings apply only the player using the interface.
 **Auto-unsubscribe to user data** choose how long, or if ever, after not using the interface before you stop receiving user data updates from the server.
 
 **Fetch data** Flushes and re-requests all data.
+
 **Flush data** Flushes all data.
+
 **Flush user data** Flushes all user data.
 
 ### Inheritance settings
 You can set up [inheritance](https://github.com/Weol/WUMA/wiki/Inheritance) here. If any usergroup is missing then it is because the selected usergroup cannot inherit from the missing usergroup(s) because the missing usergroup(s) inherit from the selected usergroup.
 
 **Select inheritance for** the usergroup that you want to select inheritance for.
+
 **Inherit limits from** the usergroup you want the selected usergroup to inherit limits from.
+
 **Inherit restrictions from** the usergroup you want the selected usergroup to inherit restrictions from.
 
 ### Adv. Server settings
 These settings should be kept as is unless you have a specific reason to change them, they determine how fast and in how big chunks data should be sent to clients.
 
 **Net send interval** the time in seconds between every time a chunk of data is sent.
+
 **Net send size** size of data chunks in bytes (ish)
+
 **Data save delay** how long data is cached before it is written to file
