@@ -31,7 +31,7 @@ These settings apply only the player using the interface.
 **Flush user data** Flushes all user data.
 
 ### Inheritance settings
-You can set up inheritance here. If any usergroup is missing then it is because the selected usergroup cannot inherit from the missing usergroup(s) because the missing usergroup(s) inherit from the selected usergroup.
+You can set up [inheritance](https://github.com/Weol/WUMA/wiki/Inheritance) here. If any usergroup is missing then it is because the selected usergroup cannot inherit from the missing usergroup(s) because the missing usergroup(s) inherit from the selected usergroup.
 
 **Select inheritance for** the usergroup that you want to select inheritance for.
 **Inherit limits from** the usergroup you want the selected usergroup to inherit limits from.
