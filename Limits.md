@@ -13,6 +13,6 @@ The **big middle list** in the middle shows all existing limits of the selected 
 
 The **add button** on the bottom right limits all the selected items from the selected usergroups. The **delete button** deletes all the limits that are selected in the big middle list. The **edit button** edits the selected limit, basically deleting it and re-adding it with specified options. Only one item can be edited at a time. The **cog button** all the way to the bottom right hides or shows the things underneath the big middle list.
 
-The **exclusive limit** checkbox specifies wether or not you want new limits to be exclusive. Read more about exclusive limits in the article for [advanced limits](https://github.com/Weol/WUMA/wiki/Advanced-limit).
+The **exclusive limit** checkbox specifies whether or not you want new limits to be exclusive. Read more about exclusive limits in the article for [advanced limits](https://github.com/Weol/WUMA/wiki/Advanced-limit).
 
 The **scope list** lets you select which [scope](https://github.com/Weol/WUMA/wiki/Scope) you want the limits you add to have.
