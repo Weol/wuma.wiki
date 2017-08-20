@@ -1,6 +1,8 @@
 # Settings
 The settings tab shows all the options that are available to configure WUMA. Here you can configure client and server settings, and set up inheritance.
+
 ![Settings](http://i.imgur.com/LspZbo2.png)
+
 ### Server settings
 **Log level** determines how much WUMA activity is logged. There are three options:
 * None - Nothing is logged
