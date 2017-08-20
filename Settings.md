@@ -14,13 +14,13 @@ The settings tab shows all the options that are available to configure WUMA. Her
 * Access - Everyone who has access to the interface gets notified
 * Relevant - Everyone who are affected by the change gets notified (more or less)
 
-**Echo changes to chat** if this is checked the users specified above will get a notification in chat, if not they will get a notification in console.
+**Echo changes to chat** if this is checked then the users specified above it will get a notification in chat, if not they will get a notification in console.
 
 **Loadout chat command** this textfield sets the chat command that shows the personal loadout selector, this cannot be empty, otherwise it can be anything at all.
 
 ### Client settings
 These settings apply only the player using the interface.
-**Request data on join** if this is checked you request all data on join, otherwise data will be requested as it is needed.
+**Request data on join** if this is checked then you request all data on join, otherwise data will be requested as it is needed.
 
 **Auto-unsubscribe to data** choose how long, or if ever, after not using the interface before you stop receiving data updates from the server.
 
@@ -31,10 +31,9 @@ These settings apply only the player using the interface.
 **Flush user data** Flushes all user data.
 
 ### Inheritance settings
-You can set up inheritance here. If a usergroups inherits another limits or restrictions everything that applies to that usergroup will apply to the inheriting usergroup. If the inheriting usergroup also restricts or limits the same item, then that restriction or limit will apply instead. This also means that any usergroups that inherits from the inheriting usergroup will also inherit the first usergroups restrictions and limits, if however the second usergroup has a restricts or limits something that the first usergroup restricts or limits then the third usergroup will inherit the second usergroups instance of the restriction or limit.
-Inheritances cannot go in a loop, so usergroups can't inherit from a usergroup that inherits it.
+You can set up inheritance here. If any usergroup is missing then it is because the selected usergroup cannot inherit from the missing usergroup(s) because the missing usergroup(s) inherit from the selected usergroup.
 
-**Select inheritance for** the usergroup that you want to edit inheritance for.
+**Select inheritance for** the usergroup that you want to select inheritance for.
 **Inherit limits from** the usergroup you want the selected usergroup to inherit limits from.
 **Inherit restrictions from** the usergroup you want the selected usergroup to inherit restrictions from.
 
