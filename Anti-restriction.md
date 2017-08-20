@@ -1,1 +1,1 @@
-as
+Restrictions can be anti-restrictions, this means that the restriction will do the opposite; as if there was no restriction at all. The purpose of this is so that you can negate a restriction that is inherited, or you can negate a usergroups restriction by adding an anti-restriction to a player.
