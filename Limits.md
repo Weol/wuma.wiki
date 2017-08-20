@@ -1,6 +1,3 @@
-# Limits
-Here you can add limits for usergroups.
-
 ![limits](http://i.imgur.com/dv2c30I.png)
 
 The **usergroup** list on the left shows all the usergroups on the server, you can select one or several usergroups. If several usergroups are selected then new limits will be added to all the selected usergroups.
