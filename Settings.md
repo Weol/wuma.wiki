@@ -33,6 +33,7 @@ These settings apply only the player using the interface.
 
 ### Inheritance settings
 You can set up inheritance here. If a usergroups inherits another limits or restrictions everything that applies to that usergroup will apply to the inheriting usergroup. If the inheriting usergroup also restricts or limits the same item, then that restriction or limit will apply instead. This also means that any usergroups that inherits from the inheriting usergroup will also inherit the first usergroups restrictions and limits, if however the second usergroup has a restricts or limits something that the first usergroup restricts or limits then the third usergroup will inherit the second usergroups instance of the restriction or limit.
+Inheritances cannot go in a loop, so usergroups can't inherit from a usergroup that inherits it.
 
 **Select inheritance for** the usergroup that you want to edit inheritance for.
 **Inherit limits from** the usergroup you want the selected usergroup to inherit limits from.
