@@ -1,8 +1,8 @@
 These articles are made to help people use WUMA.
 
 ### Explanations of interfaces
-* [https://github.com/Weol/WUMA/wiki/Settings](Settings)
-* [https://github.com/Weol/WUMA/wiki/Restrictions](Restrictions)
-* [https://github.com/Weol/WUMA/wiki/Limits](Limits)
-* [https://github.com/Weol/WUMA/wiki/Loadouts](Loadouts)
-* [https://github.com/Weol/WUMA/wiki/Users](Users)
+* [Settings](https://github.com/Weol/WUMA/wiki/Settings)
+* [Restrictions](https://github.com/Weol/WUMA/wiki/Restrictions)
+* [Limits](https://github.com/Weol/WUMA/wiki/Limits)
+* [Loadouts](https://github.com/Weol/WUMA/wiki/Loadouts)
+* [Users](https://github.com/Weol/WUMA/wiki/Users)
