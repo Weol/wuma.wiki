@@ -1,4 +1,3 @@
-These articles are made to help people use WUMA.
 
 ### Explanations of interfaces
 * [Settings](https://github.com/Weol/WUMA/wiki/Settings)
