@@ -1,5 +1,6 @@
 These articles explain how to use WUMA. If you have any questions, feel free to contact me.
 
+To show the WUMA GUI type _wuma_menu_ in console. To open the personal loadout chooser type _wuma_loadout_ in console.
 ### Explanations of interfaces
 * [Settings](https://github.com/Weol/WUMA/wiki/Settings)
 * [Restrictions](https://github.com/Weol/WUMA/wiki/Restrictions)
