@@ -1,4 +1,4 @@
-![loadouts](http://i.imgur.com/72tYadY.png)
+![loadouts](https://i.imgur.com/ppPYWAA.png)
 
 The **usergroup** list on the left shows all the usergroups on the server, you can select one or several usergroups. If several usergroups are selected then new weapons will be added to all the selected usergroups loadouts.
 
