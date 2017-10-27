@@ -12,6 +12,8 @@ The **add button** on the bottom right adds all the selected weapons from the se
 
 The **ignore restrictions** checkbox specifies wether or not you want new weapons you add to ignore restrictions. If it is checked then the player will spawn with the weapon even if that weapon has been restricted from the usergroup or player, if it is left unchecked then the player will not spawn with the weapon if it has been restricted.
 
+The **enforce loadout** checkbox specifies wether or not the current loadout should be enforced or not. If it is enforced then the usergroup(s) or players(s) will only spawn with the weapons in the loadout. If it is not enforced then they will spawn with the weapons in their loadout as well as any other weapons that originate from another addon or from the gamemode.
+ 
 The **scope** list lets you select which [scope](https://github.com/Weol/WUMA/wiki/Scope) you want the weapons you add to have.
 
 The **set as** button on the bottom left shows a window where you can duplicate a players loadout.
